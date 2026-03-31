@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a CS student at the University of Edinburgh, currently taking CS50 and building a cocktail prep tool.
+I'm a CS student at the University of Edinburgh.
 
 <!--
 **Cal-A-2005/Cal-A-2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
